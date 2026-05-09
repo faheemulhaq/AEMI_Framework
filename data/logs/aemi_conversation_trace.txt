@@ -1,0 +1,135 @@
+[2026-03-24 13:58:17] USER: Hii
+[2026-03-24 13:58:17] AEMI: Hello! It's nice to see you. How are you feeling today?
+--------------------------------------------------------------------------------
+[2026-03-24 13:58:30] USER: my name is Faheem
+[2026-03-24 13:58:30] AEMI: Hello Faheem, nice to meet you! How can I support you today?
+--------------------------------------------------------------------------------
+[2026-03-24 13:59:21] USER: i am very excited about the project i am working on and now i am worried that can i finish the project in time
+[2026-03-24 13:59:21] AEMI: It's great to hear you're excited about your project! It's normal to feel a bit worried about meeting deadlines. How about we break the project into smaller tasks and set some milestones? That might help you feel more confident and in control.
+--------------------------------------------------------------------------------
+[2026-03-24 13:59:59] USER: but first i want to be very talk about a moive i was recently
+[2026-03-24 13:59:59] AEMI: Sure, Faheem, let's chat about the movie you were recently watching. What did you enjoy most about it?
+--------------------------------------------------------------------------------
+[2026-03-24 14:02:50] USER: avatar fire and ash
+[2026-03-24 14:02:50] AEMI: I understand you're feeling overwhelmed, Faheem. It sounds like the project you're working on is really important to you. Can you tell me more about what's making it feel so challenging right now?
+--------------------------------------------------------------------------------
+[2026-03-24 14:03:50] USER: can u tell me how to cool when lot of work to be done
+[2026-03-24 14:03:50] AEMI: It sounds like you're feeling overwhelmed with a lot on your plate. One way to cool down might be to break your tasks into smaller, manageable steps. This can help make the workload feel more approachable. What do you think about trying that?
+--------------------------------------------------------------------------------
+[2026-03-24 14:04:06] USER: i want to end now
+[2026-03-24 14:04:06] AEMI: I understand you want to end now. Is there anything specific you'd like to share or any small step you'd feel comfortable taking before we close?
+--------------------------------------------------------------------------------
+[2026-03-24 22:58:04] USER: hii
+[2026-03-24 22:58:04] INTENT: emotional_expression
+[2026-03-24 22:58:04] ACTION: stabilize
+[2026-03-24 22:58:04] MODALITIES: TEXT(q=0.350,c=0.774,active=True), VOICE(q=1.000,c=0.874,active=True), VIDEO(q=0.000,c=0.000,active=False)
+[2026-03-24 22:58:04] AEMI: Hello there. It's good to chat. How are you feeling today? Sometimes just talking can make things feel a bit lighter.
+--------------------------------------------------------------------------------
+[2026-03-25 00:26:32] USER: no
+[2026-03-25 00:26:32] INTENT: emotional_expression
+[2026-03-25 00:26:32] ACTION: validate_and_explore
+[2026-03-25 00:26:32] MODALITIES: TEXT(q=0.350,c=0.553,active=True), VOICE(q=1.000,c=0.901,active=True), VIDEO(q=0.995,c=0.933,active=True)
+[2026-03-25 00:26:32] AEMI: I understand you're feeling mixed right now. It's okay to take a moment. What would help more right now: just some comfort, or a small step forward?
+--------------------------------------------------------------------------------
+[2026-03-25 00:26:41] USER: I'm feeling so low.
+[2026-03-25 00:26:41] INTENT: emotional_expression
+[2026-03-25 00:26:41] ACTION: stabilize
+[2026-03-25 00:26:41] MODALITIES: TEXT(q=0.500,c=0.980,active=True), VOICE(q=0.993,c=0.858,active=True), VIDEO(q=0.982,c=0.913,active=True)
+[2026-03-25 00:26:41] AEMI: I understand you're feeling low. It's okay to feel this way sometimes. Let's focus on taking a small step to help you feel a bit better. How about we try a short, calming activity together?
+--------------------------------------------------------------------------------
+[2026-03-25 00:26:43] USER: feeling so lonely.
+[2026-03-25 00:26:43] INTENT: emotional_expression
+[2026-03-25 00:26:43] ACTION: comfort_then_clarify
+[2026-03-25 00:26:43] MODALITIES: TEXT(q=0.450,c=0.990,active=True), VOICE(q=1.000,c=1.000,active=True), VIDEO(q=1.000,c=0.943,active=True)
+[2026-03-25 00:26:43] AEMI: I understand you're feeling lonely. It's okay to feel that way sometimes. Would it help to talk about someone or something that makes you feel connected?
+--------------------------------------------------------------------------------
+[2026-03-27 14:09:07] USER: It is listening to me.
+[2026-03-27 14:09:07] INTENT: emotional_expression
+[2026-03-27 14:09:07] ACTION: validate_and_explore
+[2026-03-27 14:09:07] MODALITIES: TEXT(q=0.550,c=0.510,active=True), VOICE(q=1.000,c=0.936,active=True), VIDEO(q=0.963,c=0.885,active=True)
+[2026-03-27 14:09:07] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:09:17] USER: day,
+[2026-03-27 14:09:17] INTENT: emotional_expression
+[2026-03-27 14:09:17] ACTION: comfort_then_clarify
+[2026-03-27 14:09:17] MODALITIES: TEXT(q=0.350,c=0.495,active=True), VOICE(q=0.893,c=0.731,active=True), VIDEO(q=0.974,c=0.901,active=True)
+[2026-03-27 14:09:17] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:09:29] USER: And continuation meet.
+[2026-03-27 14:09:29] INTENT: emotional_expression
+[2026-03-27 14:09:29] ACTION: comfort_then_clarify
+[2026-03-27 14:09:29] MODALITIES: TEXT(q=0.450,c=0.906,active=True), VOICE(q=1.000,c=1.000,active=True), VIDEO(q=0.950,c=0.865,active=True)
+[2026-03-27 14:09:29] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:09:31] USER: if he sees that, can you see it?
+[2026-03-27 14:09:31] INTENT: emotional_expression
+[2026-03-27 14:09:31] ACTION: comfort_then_clarify
+[2026-03-27 14:09:31] MODALITIES: TEXT(q=0.700,c=0.771,active=True), VOICE(q=1.000,c=1.000,active=True), VIDEO(q=1.000,c=0.945,active=True)
+[2026-03-27 14:09:31] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:09:36] USER: Yeah, you can see that.
+[2026-03-27 14:09:36] INTENT: emotional_expression
+[2026-03-27 14:09:36] ACTION: comfort_then_clarify
+[2026-03-27 14:09:36] MODALITIES: TEXT(q=0.550,c=0.772,active=True), VOICE(q=1.000,c=1.000,active=True), VIDEO(q=0.000,c=0.000,active=False)
+[2026-03-27 14:09:36] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:09:39] USER: you can see the response also
+[2026-03-27 14:09:39] INTENT: emotional_expression
+[2026-03-27 14:09:39] ACTION: comfort_then_clarify
+[2026-03-27 14:09:39] MODALITIES: TEXT(q=0.600,c=0.932,active=True), VOICE(q=1.000,c=1.000,active=True), VIDEO(q=0.983,c=0.914,active=True)
+[2026-03-27 14:09:39] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:09:55] USER: Hello? Hi Emma.
+[2026-03-27 14:09:55] INTENT: emotional_expression
+[2026-03-27 14:09:55] ACTION: comfort_then_clarify
+[2026-03-27 14:09:55] MODALITIES: TEXT(q=0.450,c=0.624,active=True), VOICE(q=0.994,c=0.860,active=True), VIDEO(q=0.977,c=0.906,active=True)
+[2026-03-27 14:09:55] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:09:58] USER: ハイマ
+[2026-03-27 14:09:58] INTENT: emotional_expression
+[2026-03-27 14:09:58] ACTION: comfort_then_clarify
+[2026-03-27 14:09:58] MODALITIES: TEXT(q=0.350,c=0.833,active=True), VOICE(q=0.978,c=0.839,active=True), VIDEO(q=0.977,c=0.906,active=True)
+[2026-03-27 14:09:58] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:10:05] USER: Let's learn.
+[2026-03-27 14:10:05] INTENT: emotional_expression
+[2026-03-27 14:10:05] ACTION: comfort_then_clarify
+[2026-03-27 14:10:05] MODALITIES: TEXT(q=0.400,c=0.847,active=True), VOICE(q=1.000,c=0.945,active=True), VIDEO(q=1.000,c=0.953,active=True)
+[2026-03-27 14:10:05] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:10:08] USER: Let's learn about Declaring.
+[2026-03-27 14:10:08] INTENT: emotional_expression
+[2026-03-27 14:10:08] ACTION: comfort_then_clarify
+[2026-03-27 14:10:08] MODALITIES: TEXT(q=0.500,c=0.573,active=True), VOICE(q=1.000,c=0.980,active=True), VIDEO(q=0.993,c=0.930,active=True)
+[2026-03-27 14:10:08] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:10:22] USER: Let's
+[2026-03-27 14:10:22] INTENT: emotional_expression
+[2026-03-27 14:10:22] ACTION: comfort_then_clarify
+[2026-03-27 14:10:22] MODALITIES: TEXT(q=0.350,c=0.802,active=True), VOICE(q=0.874,c=0.707,active=True), VIDEO(q=1.000,c=0.950,active=True)
+[2026-03-27 14:10:22] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:10:24] USER: Let's yeah
+[2026-03-27 14:10:24] INTENT: emotional_expression
+[2026-03-27 14:10:24] ACTION: encourage
+[2026-03-27 14:10:24] MODALITIES: TEXT(q=0.400,c=0.824,active=True), VOICE(q=0.893,c=0.731,active=True), VIDEO(q=1.000,c=0.973,active=True)
+[2026-03-27 14:10:24] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:10:27] USER: Yeah, it is.
+[2026-03-27 14:10:27] INTENT: emotional_expression
+[2026-03-27 14:10:27] ACTION: encourage
+[2026-03-27 14:10:27] MODALITIES: TEXT(q=0.450,c=0.858,active=True), VOICE(q=1.000,c=0.935,active=True), VIDEO(q=0.000,c=0.000,active=False)
+[2026-03-27 14:10:27] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:10:30] USER: It is taking but it is in a loop right now.
+[2026-03-27 14:10:30] INTENT: emotional_expression
+[2026-03-27 14:10:30] ACTION: encourage
+[2026-03-27 14:10:30] MODALITIES: TEXT(q=0.850,c=0.834,active=True), VOICE(q=1.000,c=1.000,active=True), VIDEO(q=0.000,c=0.000,active=False)
+[2026-03-27 14:10:30] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------
+[2026-03-27 14:10:33] USER: I think it's gotten to a group.
+[2026-03-27 14:10:33] INTENT: emotional_expression
+[2026-03-27 14:10:33] ACTION: encourage
+[2026-03-27 14:10:33] MODALITIES: TEXT(q=0.650,c=0.644,active=True), VOICE(q=1.000,c=0.989,active=True), VIDEO(q=0.000,c=0.000,active=False)
+[2026-03-27 14:10:33] AEMI: I’m here with you. Let’s take this step by step.
+--------------------------------------------------------------------------------

@@ -1,0 +1,14 @@
+# Project dependencies
+torch
+transformers
+numpy
+pandas
+scikit-learn
+sentence-transformers
+matplotlib
+requests
+beautifulsoup4
+sounddevice
+opencv-python
+soundfile
+openai-whisper

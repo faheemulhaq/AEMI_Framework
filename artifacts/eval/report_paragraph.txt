@@ -1,0 +1,10 @@
+The benchmark results show that the current AEMI configuration does not yet outperform the rule-based baseline on this controlled benchmark, although it remains competitive and provides a richer adaptive architecture.
+
+Intent classification accuracy difference: 0.00 percentage points.
+Action selection accuracy difference: 0.00 percentage points.
+Expected emotional alignment difference: 0.00 percentage points.
+Predicted emotional alignment difference: 0.00 percentage points.
+
+The expected emotional alignment score measures whether the selected action matches the benchmark label. The predicted emotional alignment score measures whether the selected action is consistent with the system's own predicted intent. This distinction is important because it separates errors caused by intent classification from errors caused by policy action selection.
+
+The additional latency of 0.92 ms is acceptable for interactive use. The main future improvement is better intent calibration and PPO policy tuning.

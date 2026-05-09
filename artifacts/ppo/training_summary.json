@@ -1,0 +1,93 @@
+{
+  "status": "completed",
+  "train_seconds": 281.7982552051544,
+  "config": {
+    "total_timesteps": 120000,
+    "learning_rate": 0.0003,
+    "n_steps": 512,
+    "batch_size": 64,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "eval_freq": 5000,
+    "n_eval_episodes": 10,
+    "save_freq": 5000,
+    "seed": 42,
+    "device": "auto"
+  },
+  "artifacts": {
+    "model_path": "artifacts\\ppo\\aemi_ppo.zip",
+    "final_model_path": "artifacts\\ppo\\aemi_ppo_final.zip",
+    "best_model_path": "artifacts\\ppo\\best_model\\best_model.zip",
+    "train_metrics_csv": "artifacts\\ppo\\train_metrics.csv",
+    "summary_json": "artifacts\\ppo\\training_summary.json"
+  },
+  "final_eval": {
+    "episodes": 10,
+    "mean_reward": 2.197999954223633,
+    "std_reward": 0.1722532957792282,
+    "min_reward": 2.0,
+    "max_reward": 2.444000005722046,
+    "mean_length": 20.0,
+    "raw_rewards": [
+      2.324000000000001,
+      2.240000000000001,
+      2.0000000000000004,
+      2.240000000000001,
+      2.0000000000000004,
+      2.4080000000000013,
+      2.0000000000000004,
+      2.4440000000000013,
+      2.0000000000000004,
+      2.324000000000001
+    ],
+    "raw_lengths": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ]
+  },
+  "best_eval": {
+    "episodes": 10,
+    "mean_reward": 2.5576367378234863,
+    "std_reward": 0.17378447949886322,
+    "min_reward": 2.292140245437622,
+    "max_reward": 2.823741912841797,
+    "mean_length": 20.0,
+    "raw_rewards": [
+      2.7344412922782166,
+      2.519693737162775,
+      2.4365568475423904,
+      2.29214024205244,
+      2.413013179860048,
+      2.654788176733497,
+      2.769863303832314,
+      2.363145222329986,
+      2.5689830995195333,
+      2.82374194678162
+    ],
+    "raw_lengths": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ]
+  }
+}
